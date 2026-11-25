@@ -1,6 +1,6 @@
 set(HEADERS IRos2.h)
 
-if (ENABLE_ROS2)
+if(ROS2_FOUND)
   list(APPEND SOURCES Ros2.cpp
                       Ros2InputPublisher.cpp
                       Ros2Node.cpp
@@ -35,15 +35,14 @@ if (ENABLE_ROS2)
   core_add_library(smarthome_ros2)
 
   # TODO: Why is this needed? Link error started occuring after an image_transport PR
-  target_link_libraries(smarthome_ros2 PUBLIC
+  target_link_libraries(${CORE_LIBRARY} PUBLIC
     image_transport::image_transport
   )
   # TODO: Why is this needed? Missing oasis_msgs headers after updating to Ubuntu 23.10
-  find_package(oasis_msgs REQUIRED)
-  target_link_libraries(smarthome_ros2 PUBLIC
+  target_link_libraries(${CORE_LIBRARY} PUBLIC
     ${oasis_msgs_LIBRARIES}
   )
-  target_include_directories(smarthome_ros2 PUBLIC
+  target_include_directories(${CORE_LIBRARY} PUBLIC
     ${oasis_msgs_INCLUDE_DIRS}
   )
 else()
