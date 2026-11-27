@@ -145,9 +145,9 @@
 						</item>
 						<item>
 							<label>LEGO Air Quality Lab</label>
-							<property name="smarthome.isactive">$VAR[SmartHomeSystemOceanPlatformIsActive]</property>
-							<property name="smarthome.cputemperature">$INFO[SmartHome.System(oceanplatform).CPUTemperature]</property>
-							<property name="smarthome.cpuutilization">$INFO[SmartHome.System(oceanplatform).CPUUtilization]</property>
+							<property name="smarthome.isactive">$VAR[SmartHomeSystemAirLabIsActive]</property>
+							<property name="smarthome.cputemperature">$INFO[SmartHome.System(airlab).CPUTemperature]</property>
+							<property name="smarthome.cpuutilization">$INFO[SmartHome.System(airlab).CPUUtilization]</property>
 						</item>
 						<item>
 							<label>LEGO Train Station</label>
@@ -162,6 +162,18 @@
 							<property name="smarthome.cpuutilization">$INFO[SmartHome.System(falcon).CPUUtilization]</property>
 						</item>
 						<item>
+							<label>LEGO Ocean Platform</label>
+							<property name="smarthome.isactive">$VAR[SmartHomeSystemOceanPlatformIsActive]</property>
+							<property name="smarthome.cputemperature">$INFO[SmartHome.System(oceanplatform).CPUTemperature]</property>
+							<property name="smarthome.cpuutilization">$INFO[SmartHome.System(oceanplatform).CPUUtilization]</property>
+						</item>
+						<item>
+							<label>LEGO Visual Cortex</label>
+							<property name="smarthome.isactive">$VAR[SmartHomeSystemOceanPlatformIsActive]</property>
+							<property name="smarthome.cputemperature">$INFO[SmartHome.System(oceanplatform).CPUTemperature]</property>
+							<property name="smarthome.cpuutilization">$INFO[SmartHome.System(oceanplatform).CPUUtilization]</property>
+						</item>
+						<item>
 							<label>Door</label>
 							<property name="smarthome.isactive">$VAR[SmartHomeSystemDoorIsActive]</property>
 							<property name="smarthome.cputemperature">$INFO[SmartHome.System(door).CPUTemperature]</property>
@@ -172,12 +184,6 @@
 							<property name="smarthome.isactive">$VAR[SmartHomeSystemPatioIsActive]</property>
 							<property name="smarthome.cputemperature">$INFO[SmartHome.System(patio).CPUTemperature]</property>
 							<property name="smarthome.cpuutilization">$INFO[SmartHome.System(patio).CPUUtilization]</property>
-						</item>
-						<item>
-							<label>Patio 2</label>
-							<property name="smarthome.isactive">$VAR[SmartHomeSystemGateIsActive]</property>
-							<property name="smarthome.cputemperature">$INFO[SmartHome.System(gate).CPUTemperature]</property>
-							<property name="smarthome.cpuutilization">$INFO[SmartHome.System(gate).CPUUtilization]</property>
 						</item>
 					</content>
 				</control>
